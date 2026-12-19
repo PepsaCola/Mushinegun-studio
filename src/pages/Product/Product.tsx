@@ -44,8 +44,8 @@ export const Product: FC = () => {
 
     const [isExpanded, setIsExpanded] = useState<boolean>(false);
     const [activeImg, setActiveImg] = useState<string>(product.images[0]);
-    const [currency, setCurrency] = useState<string>("USD");
-    const [license, setLicense] = useState<string>("Personal License");
+    const [, setCurrency] = useState<string>("USD");
+    const [, setLicense] = useState<string>("Personal License");
 
     return (
         <div className="w-full min-h-screen text-white font-sans px-4 md:px-8 pb-10">

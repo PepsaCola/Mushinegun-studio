@@ -25,11 +25,7 @@ export const Sidebar = () => {
                         }
                         `}
                     >
-                        {({isActive}) => (
-                            <>
-                                <span className={'mt-[2px]'}>{item.name}</span>
-                            </>
-                        )}
+                        <span className={'mt-[2px]'}>{item.name}</span>
                     </NavLink>
                 ))}
             </div>
@@ -38,4 +34,3 @@ export const Sidebar = () => {
         </aside>
     );
 };
-

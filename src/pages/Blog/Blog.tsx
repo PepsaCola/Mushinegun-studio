@@ -38,7 +38,7 @@ const posts: BlogPost[] = [
 ];
 
 export const Blog = () => {
-    const [category, setCategory] = useState("Categories");
+    const [, setCategory] = useState("Categories");
 
     return (
         <div className="w-full text-white">
